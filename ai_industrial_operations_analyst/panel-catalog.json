@@ -1,0 +1,61 @@
+{
+  "catalogVersion": 1,
+  "samplingIntervalSeconds": 300,
+  "groups": [
+    {
+      "id": "distribution-utility",
+      "label": "Distribution & Utility",
+      "order": 1,
+      "panels": [
+        { "deviceId": 20, "slaveAddress": 20, "slug": "lvmdp", "sourceName": "LVMDP", "displayName": "LVMDP", "visualPreset": "main-distribution", "displayOrder": 1 },
+        { "deviceId": 21, "slaveAddress": 21, "slug": "utility", "sourceName": "Utility", "displayName": "Utility", "visualPreset": "utility", "displayOrder": 2 },
+        { "deviceId": 22, "slaveAddress": 22, "slug": "neutral-ground", "sourceName": "NETRAL GROUND", "displayName": "Neutral Ground", "visualPreset": "neutral-ground", "displayOrder": 3 }
+      ]
+    },
+    {
+      "id": "production-api",
+      "label": "Production API",
+      "order": 2,
+      "panels": [
+        { "deviceId": 30, "slaveAddress": 30, "slug": "receptacle-lighting-api", "sourceName": "Recaptacle&lighting API", "displayName": "Receptacle & Lighting API", "visualPreset": "branch-panel", "displayOrder": 1 },
+        { "deviceId": 31, "slaveAddress": 31, "slug": "sdp-api", "sourceName": "SDP API", "displayName": "SDP API", "visualPreset": "branch-panel", "displayOrder": 2 },
+        { "deviceId": 32, "slaveAddress": 32, "slug": "machine-api", "sourceName": "Machine API", "displayName": "Machine API", "visualPreset": "machine-panel", "displayOrder": 3 },
+        { "deviceId": 33, "slaveAddress": 33, "slug": "hvac-api", "sourceName": "HVAC API", "displayName": "HVAC API", "visualPreset": "hvac-panel", "displayOrder": 4 }
+      ]
+    },
+    {
+      "id": "fdf",
+      "label": "FDF",
+      "order": 3,
+      "panels": [
+        { "deviceId": 34, "slaveAddress": 34, "slug": "machine-fdf", "sourceName": "Machine FDF", "displayName": "Machine FDF", "visualPreset": "machine-panel", "displayOrder": 1 },
+        { "deviceId": 35, "slaveAddress": 35, "slug": "ahu-fdf", "sourceName": "AHU FDF", "displayName": "AHU FDF", "visualPreset": "hvac-panel", "displayOrder": 2 }
+      ]
+    },
+    {
+      "id": "quality-control",
+      "label": "Quality Control (QC)",
+      "order": 4,
+      "panels": [
+        { "deviceId": 80, "slaveAddress": 80, "slug": "lighting-qc", "sourceName": "Lighting QC", "displayName": "Lighting QC", "visualPreset": "branch-panel", "displayOrder": 1 },
+        { "deviceId": 81, "slaveAddress": 81, "slug": "receptacle-qc", "sourceName": "Receptacle QC", "displayName": "Receptacle QC", "visualPreset": "branch-panel", "displayOrder": 2 },
+        { "deviceId": 82, "slaveAddress": 82, "slug": "hvac-qc", "sourceName": "HVAC QC", "displayName": "HVAC QC", "visualPreset": "hvac-panel", "displayOrder": 3 },
+        { "deviceId": 83, "slaveAddress": 83, "slug": "sdp-qc", "sourceName": "SDP QC", "displayName": "SDP QC", "visualPreset": "branch-panel", "displayOrder": 4 }
+      ]
+    }
+  ],
+  "visualPresets": {
+    "main-distribution": { "width": 1.35, "height": 2.15, "depth": 0.72, "note": "Illustrative proportions only; not to scale." },
+    "utility": { "width": 1.20, "height": 2.00, "depth": 0.68, "note": "Illustrative proportions only; not to scale." },
+    "neutral-ground": { "width": 0.92, "height": 1.70, "depth": 0.55, "note": "Illustrative proportions only; not to scale." },
+    "branch-panel": { "width": 0.92, "height": 1.75, "depth": 0.55, "note": "Illustrative proportions only; not to scale." },
+    "machine-panel": { "width": 1.05, "height": 1.90, "depth": 0.62, "note": "Illustrative proportions only; not to scale." },
+    "hvac-panel": { "width": 1.05, "height": 1.90, "depth": 0.62, "note": "Illustrative proportions only; not to scale." }
+  },
+  "statusPolicy": {
+    "expectedIntervalSeconds": 300,
+    "onlineMaxAgeSeconds": 600,
+    "delayedMaxAgeSeconds": 900,
+    "offlineAfterSeconds": 900
+  }
+}

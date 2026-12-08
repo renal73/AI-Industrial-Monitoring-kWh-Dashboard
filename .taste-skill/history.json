@@ -1,0 +1,23 @@
+{
+ "palettes": [
+  "soot-pale-lime"
+ ],
+ "types": [
+  "host"
+ ],
+ "dealt": [
+  "geist",
+  "epilogue",
+  "plex",
+  "host",
+  "gabarito",
+  "reddit"
+ ],
+ "moments": [
+  {
+   "id": "liquid-type",
+   "at": "2026-11-11T13:10:18.588Z",
+   "seed": "ae7a7466"
+  }
+ ]
+}

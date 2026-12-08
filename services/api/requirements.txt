@@ -1,0 +1,18 @@
+# Backend dependencies for the FastAPI service.
+# Python 3.12 (verified on the acquisition host).
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.10
+argon2-cffi==23.1.0
+python-multipart==0.0.20
+
+# Background jobs (archive/backup/export) and Excel generation
+apscheduler==3.11.0
+openpyxl==3.1.5
+
+# Tests and HTTP client for end-to-end checks
+pytest==8.3.4
+httpx==0.28.1

@@ -1,0 +1,6 @@
+# scraper control artefacts written next to Scripting/main.py
+.scraper.stop
+.scraper.state.json
+.scraper.log
+__pycache__/
+*.pyc
